@@ -301,6 +301,11 @@ if st.session_state.analysis is not None:
 
         st.subheader("Satellite Heat Map")
 
+        st.caption(
+            "Click anywhere on the map to inspect "
+            "the land surface temperature at that location."
+        )
+
         map_data = st_folium(
             heat_map,
             width=1100,
