@@ -1,10 +1,26 @@
 import ee
 import folium
 import streamlit as st
+import json
 from streamlit_folium import st_folium
 
 # Connect to Google Earth Engine
-ee.Initialize(project="still-chassis-517208-g7")
+if "service_account_json" in st.secrets:
+    service_account_info = json.loads(
+        st.secrets["service_account_json"]
+    )
+
+    credentials = ee.ServiceAccountCredentials(
+        service_account_info["client_email"],
+        key_data=json.dumps(service_account_info)
+    )
+
+    ee.Initialize(
+        credentials,
+        project="still-chassis-517208-g7"
+    )
+else:
+    ee.Initialize(project="still-chassis-517208-g7")
 
 # Website configuration
 st.set_page_config(
