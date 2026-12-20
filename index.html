@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HeatLens | Interactive Urban Heat Mapping</title>
+    <meta name="description" content="Explore land surface temperatures using HeatLens, an interactive application powered by Google Earth Engine and Landsat 9 satellite imagery.">
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b1220;
+            color: #f1f5f9;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 24px 8%;
+            border-bottom: 1px solid #263449;
+        }
+
+        header h2 { color: #60a5fa; margin: 0; }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 75px 24px;
+        }
+
+        .hero {
+            text-align: center;
+            padding-bottom: 55px;
+        }
+
+        .hero h1 { font-size: 48px; margin-bottom: 12px; }
+        .hero p { color: #b8c6d9; font-size: 18px; }
+
+        .buttons { margin-top: 28px; }
+
+        .button {
+            display: inline-block;
+            padding: 12px 22px;
+            margin: 6px;
+            border-radius: 8px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .button.secondary { background: #263449; }
+
+        section {
+            margin-top: 42px;
+            padding: 28px;
+            background: #131e30;
+            border-radius: 12px;
+        }
+
+        h2 { color: #60a5fa; }
+        a { color: #93c5fd; }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #94a3b8;
+            border-top: 1px solid #263449;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 36px; }
+        }
+    </style>
+</head>
+
+<body>
+<header>
+    <h2>HeatLens</h2>
+</header>
+
+<main>
+    <div class="hero">
+        <h1>Explore Urban Heat with Satellite Data</h1>
+        <p>
+            An interactive application for exploring and visualising
+            land surface temperatures using Landsat 9 satellite imagery.
+        </p>
+
+        <div class="buttons">
+            <a class="button"
+               href="https://heatlens-ygurtn96u7jc5bjrpb63qe.streamlit.app/">
+                Launch HeatLens
+            </a>
+
+            <a class="button secondary"
+               href="https://github.com/ashuumukherjee-spec/HeatLens">
+                View Source Code
+            </a>
+        </div>
+    </div>
+
+    <section>
+        <h2>About the Project</h2>
+        <p>
+            HeatLens is an interactive geospatial application that
+            uses Google Earth Engine and Landsat 9 satellite imagery
+            to explore land surface temperatures across different
+            geographical locations.
+        </p>
+        <p>
+            Users can enter geographical coordinates, analyse
+            available satellite observations and explore temperature
+            patterns through an interactive, colour-coded map.
+        </p>
+    </section>
+
+    <section>
+        <h2>How It Works</h2>
+        <p>
+            HeatLens retrieves Landsat 9 Collection 2 Level-2
+            satellite data through the Google Earth Engine API.
+            Thermal observations are processed to calculate
+            land surface temperatures in degrees Celsius.
+        </p>
+        <p>
+            Cloud and shadow-affected pixels are filtered using
+            quality information. The resulting temperature data
+            is displayed through an interactive map.
+        </p>
+    </section>
+
+    <section>
+        <h2>Technology</h2>
+        <ul>
+            <li>Python</li>
+            <li>Google Earth Engine API</li>
+            <li>Landsat 9 Collection 2 Level-2</li>
+            <li>Streamlit</li>
+            <li>Folium and Streamlit-Folium</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Explore the Project</h2>
+        <p>
+            <a href="https://devpost.com/software/heatlens-tdlogv">
+                Devpost Submission
+            </a>
+        </p>
+        <p>
+            <a href="https://www.youtube.com/watch?v=-SgI2DD7G70">
+                Project Demonstration
+            </a>
+        </p>
+        <p>
+            <a href="https://github.com/ashuumukherjee-spec/HeatLens">
+                GitHub Repository
+            </a>
+        </p>
+    </section>
+</main>
+
+<footer>
+    HeatLens | Interactive Urban Land Surface Temperature Mapping
+    Using Landsat 9
+</footer>
+
+</body>
+</html>
